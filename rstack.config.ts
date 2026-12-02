@@ -63,7 +63,7 @@ define.lib({
             rules: [
               {
                 test: /[\\/]@rsdoctor[\\/]core[\\/]dist[\\/]r\.js$/,
-                use: [resolve('scripts/bundle-caniuse-lite.cjs')],
+                use: [resolve('build-helpers/inline-caniuse-data.cjs')],
               },
             ],
           },
