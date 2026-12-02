@@ -10,7 +10,7 @@ Report Rsdoctor bundle metrics on pull requests and workflow summaries, with opt
 
 ```yaml
 - name: Bundle Analysis
-  uses: step-security/rsdoctor-action@main
+  uses: step-security/rsdoctor-action@v1
   with:
     file_path: 'dist/rsdoctor-data.json'
 ```
