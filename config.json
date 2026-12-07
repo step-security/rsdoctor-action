@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "reimplemented",
+  "action_type": "node",
+  "upstream": {
+    "repository": "web-infra-dev/rsdoctor-action",
+    "synced_tag": "v1.2.1",
+    "synced_commit": "d5bda00d0d6e966f75130e0634502ce63dc7b9d8",
+    "archived": false
+  }
+}
